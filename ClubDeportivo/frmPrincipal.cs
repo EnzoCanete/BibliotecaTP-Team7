@@ -25,7 +25,9 @@ namespace ClubDeportivo
         private void btnRegistrar_Click(object sender, EventArgs e)
         {
             frmRegistro ventanaRegistro = new frmRegistro();
-            ventanaRegistro.ShowDialog();
+            ventanaRegistro.Show();
+            this.Hide();
         }
+
     }
 }
